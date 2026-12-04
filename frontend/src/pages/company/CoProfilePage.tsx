@@ -124,7 +124,7 @@ export default function CoProfilePage({ navigate }: Props) {
       </div>
 
       {/* 2. Hero Showcase Card */}
-      <div className="bg-white rounded-3xl border border-slate-200/80 shadow-sm overflow-hidden">
+      <div className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
         {/* Top Cover Photo Banner */}
         <div className="relative h-52 sm:h-64 w-full overflow-hidden bg-slate-900">
           <img
@@ -136,7 +136,7 @@ export default function CoProfilePage({ navigate }: Props) {
             }}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-          <span className="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-slate-950/60 backdrop-blur-md text-white text-xs font-semibold border border-white/20 shadow-xs flex items-center gap-1.5">
+          <span className="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-slate-900 text-white text-xs font-semibold border border-slate-700 shadow-xs flex items-center gap-1.5">
             <span>📍</span>
             <span>Dhaka Headquarters</span>
           </span>
@@ -147,7 +147,7 @@ export default function CoProfilePage({ navigate }: Props) {
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
             <div className="flex flex-col sm:flex-row sm:items-start gap-5">
               {/* Elevated Squircle Brand Logo overlapping the banner photo */}
-              <div className="-mt-12 sm:-mt-16 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white p-2.5 shadow-xl border-4 border-white flex items-center justify-center shrink-0 z-10">
+              <div className="-mt-12 sm:-mt-16 w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-white p-2.5 shadow-xl border-4 border-white flex items-center justify-center shrink-0 z-10">
                 <CompanyLogo name={companyName} size={72} />
               </div>
 
@@ -207,7 +207,7 @@ export default function CoProfilePage({ navigate }: Props) {
 
       {/* Editor Drawer */}
       {isEditing && (
-        <div className="bg-white rounded-3xl border border-indigo-200 p-6 lg:p-8 shadow-xl space-y-4 animate-scale-up">
+        <div className="bg-white rounded-2xl border border-indigo-200 p-6 lg:p-8 shadow-xl space-y-4 animate-scale-up">
           <h3 className="font-extrabold text-base text-slate-900 pb-2 border-b border-slate-100">
             Edit Public Profile Details
           </h3>

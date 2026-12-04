@@ -178,10 +178,10 @@ export default function RegisterPage({
               <span className="font-sans font-extrabold text-2xl text-slate-900 tracking-tight">
                 Intern
               </span>
-              <span className="font-sans text-2xl font-black tracking-tight bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 bg-clip-text text-transparent ml-[2px]">
+              <span className="font-sans text-2xl font-black tracking-tight text-[#EA580C] ml-[2px]">
                 Prangon
               </span>
-              <span className="w-2 h-2 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 ml-0.5 mb-1.5 shrink-0 shadow-sm" />
+              <span className="w-2 h-2 rounded-full bg-[#F97316] ml-0.5 mb-1.5 shrink-0" />
             </div>
           </div>
 
@@ -364,7 +364,7 @@ export default function RegisterPage({
                     </label>
                     {isAcBdStudentEmail && (
                       <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200/80">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                         Automatic Verification Eligible
                       </span>
                     )}

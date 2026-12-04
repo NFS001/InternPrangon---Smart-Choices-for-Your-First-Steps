@@ -7,25 +7,16 @@ interface Props {
 
 export default function AboutPage({ navigate }: Props) {
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 right-1/4 w-[600px] h-[380px] bg-indigo-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-96 left-1/4 w-[500px] h-[340px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
       {/* ═══════════════════════════════════════════════════════════════
           1. HERO & ORIGIN STORY
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14">
         <div className="max-w-3xl mb-10">
-          {/* Category Pill */}
-          <span className="inline-block px-3.5 py-1 rounded-full text-xs font-black tracking-widest uppercase bg-amber-50 text-[#F97316] border border-amber-200/80 mb-4 shadow-2xs">
-            OUR ORIGIN STORY
-          </span>
-
           {/* Headline */}
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#0F172A] tracking-tight leading-[1.08] mb-6">
             Built by students,{' '}
-            <span className="bg-gradient-to-r from-[#4F46E5] to-[#6366F1] bg-clip-text text-transparent">
+            <span className="text-[#4F46E5]">
               for students.
             </span>
           </h1>
@@ -42,7 +33,7 @@ export default function AboutPage({ navigate }: Props) {
         </div>
 
         {/* Hero Media Element: 16:9 Lifestyle Photo */}
-        <div className="w-full aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden relative shadow-xl border border-slate-200/80 bg-slate-900 group">
+        <div className="w-full aspect-[16/9] sm:aspect-[21/9] rounded-2xl overflow-hidden relative shadow-xl border border-slate-200 bg-slate-900 group">
           <img
             src="/students_lab_collab.jpg"
             alt="Students collaborating at BRAC University campus tech lab in Mohakhali, Dhaka"
@@ -50,9 +41,9 @@ export default function AboutPage({ navigate }: Props) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
 
-          {/* Glass Anchor Badge */}
-          <div className="absolute bottom-6 left-6 sm:bottom-8 sm:left-8 px-4 py-2 rounded-2xl bg-white/20 backdrop-blur-md border border-white/30 text-white text-xs sm:text-sm font-bold shadow-lg flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+          {/* Anchor Badge */}
+          <div className="absolute bottom-6 left-6 sm:bottom-8 sm:left-8 px-4 py-2 rounded-xl bg-[#0F172A] border border-slate-700 text-white text-xs sm:text-sm font-bold shadow-lg flex items-center gap-2">
+            <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
             <span>Born in Mohakhali, Dhaka · 2026</span>
           </div>
         </div>
@@ -64,7 +55,7 @@ export default function AboutPage({ navigate }: Props) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {/* Metric 1 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
             <div className="flex items-center justify-between mb-3">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Active Listings</span>
               <span className="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-sm font-bold">
@@ -78,7 +69,7 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Metric 2 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
             <div className="flex items-center justify-between mb-3">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Verified Employers</span>
               <span className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-sm font-bold">
@@ -92,7 +83,7 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Metric 3 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
             <div className="flex items-center justify-between mb-3">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Registered Students</span>
               <span className="w-8 h-8 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-sm font-bold">
@@ -106,7 +97,7 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Metric 4 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between">
             <div className="flex items-center justify-between mb-3">
               <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Platform Founded</span>
               <span className="w-8 h-8 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center text-sm font-bold">
@@ -126,9 +117,6 @@ export default function AboutPage({ navigate }: Props) {
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-2">
-            THE PARADIGM SHIFT
-          </span>
           <h2 className="text-3xl sm:text-4xl font-black text-[#0F172A] tracking-tight">
             Fixing a broken system for good.
           </h2>
@@ -136,7 +124,7 @@ export default function AboutPage({ navigate }: Props) {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
           {/* Left Card: The Broken Status Quo */}
-          <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-rose-200/70 p-8 sm:p-10 shadow-xs flex flex-col justify-between">
+          <div className="bg-white rounded-2xl border border-rose-200 p-8 sm:p-10 shadow-xs flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-7 h-7 rounded-full bg-rose-100 text-rose-600 font-bold flex items-center justify-center text-xs">
@@ -180,8 +168,7 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Right Card: The InternPrangon Standard */}
-          <div className="bg-gradient-to-br from-[#0F172A] via-[#1E1B4B] to-[#312E81] rounded-3xl p-8 sm:p-10 text-white shadow-xl flex flex-col justify-between border border-indigo-500/20 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="bg-[#0F172A] rounded-2xl p-8 sm:p-10 text-white shadow-xl flex flex-col justify-between border border-slate-800 relative overflow-hidden">
             <div className="relative">
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-7 h-7 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center text-xs border border-emerald-400/30">
@@ -231,9 +218,6 @@ export default function AboutPage({ navigate }: Props) {
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-xs font-bold text-[#F97316] uppercase tracking-widest block mb-2">
-            STREAMLINED WORKFLOW
-          </span>
           <h2 className="text-3xl sm:text-4xl font-black text-[#0F172A] tracking-tight">
             How InternPrangon works
           </h2>
@@ -244,7 +228,7 @@ export default function AboutPage({ navigate }: Props) {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {/* For Students Pipeline */}
-          <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs">
             <div className="flex items-center gap-2 mb-6">
               <span className="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-sm font-bold">
                 🎓
@@ -289,7 +273,7 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* For Employers Pipeline */}
-          <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs">
             <div className="flex items-center gap-2 mb-6">
               <span className="w-8 h-8 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center text-sm font-bold">
                 🏢
@@ -340,9 +324,6 @@ export default function AboutPage({ navigate }: Props) {
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-2">
-            CORE ETHOS
-          </span>
           <h2 className="text-3xl sm:text-4xl font-black text-[#0F172A] tracking-tight">
             Our Guiding Principles
           </h2>
@@ -350,8 +331,8 @@ export default function AboutPage({ navigate }: Props) {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Principle 1 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs hover:shadow-md transition-shadow">
-            <div className="w-12 h-12 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-2xl mb-5">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs hover:shadow-md transition-shadow">
+            <div className="w-12 h-12 rounded-xl bg-indigo-50 flex items-center justify-center text-2xl mb-5">
               👁️
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">Transparency First</h3>
@@ -361,8 +342,8 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Principle 2 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs hover:shadow-md transition-shadow">
-            <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-2xl mb-5">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs hover:shadow-md transition-shadow">
+            <div className="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-2xl mb-5">
               🛡️
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">Verified, Not Assumed</h3>
@@ -372,8 +353,8 @@ export default function AboutPage({ navigate }: Props) {
           </div>
 
           {/* Principle 3 */}
-          <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs hover:shadow-md transition-shadow">
-            <div className="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-100 flex items-center justify-center text-2xl mb-5">
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs hover:shadow-md transition-shadow">
+            <div className="w-12 h-12 rounded-xl bg-amber-50 flex items-center justify-center text-2xl mb-5">
               👥
             </div>
             <h3 className="text-lg font-bold text-slate-900 mb-2">Community Owned</h3>
@@ -389,9 +370,6 @@ export default function AboutPage({ navigate }: Props) {
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-xs font-bold text-[#F97316] uppercase tracking-widest block mb-2">
-            THE CAPSTONE INITIATIVE
-          </span>
           <h2 className="text-3xl sm:text-4xl font-black text-[#0F172A] tracking-tight">
             Made by BRAC Students
           </h2>
@@ -437,7 +415,7 @@ export default function AboutPage({ navigate }: Props) {
           ].map((member, idx) => (
             <div
               key={idx}
-              className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-5 shadow-xs hover:shadow-md transition-all group flex flex-col justify-between"
+              className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:shadow-md transition-all group flex flex-col justify-between"
             >
               <div>
                 {/* Rounded Squircle Photo Container */}
@@ -548,16 +526,9 @@ export default function AboutPage({ navigate }: Props) {
           7. FINAL CALL TO ACTION BANNER
           ═══════════════════════════════════════════════════════════════ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-gradient-to-br from-[#0F172A] via-[#1E1B4B] to-[#312E81] p-8 sm:p-14 text-white relative overflow-hidden shadow-2xl border border-indigo-500/20">
-          {/* Subtle Orange Accent Glow Wave */}
-          <div className="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-orange-500/20 blur-3xl pointer-events-none" />
-          <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-indigo-500/20 blur-3xl pointer-events-none" />
-
+        <div className="rounded-2xl bg-[#0F172A] p-8 sm:p-14 text-white relative overflow-hidden shadow-2xl border border-slate-800">
           <div className="relative flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
             <div className="max-w-2xl">
-              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-orange-500/20 text-[#F97316] border border-orange-500/30 mb-3">
-                TAKE THE NEXT LEAP
-              </span>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
                 Ready to take your first professional step?
               </h2>

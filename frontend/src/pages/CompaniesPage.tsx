@@ -134,11 +134,7 @@ export default function CompaniesPage({ navigate, initialSearch = "" }: Props) {
     });
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 left-1/3 w-[600px] h-[380px] bg-indigo-500/8 rounded-full blur-[130px] pointer-events-none -z-10" />
-      <div className="absolute top-48 right-1/4 w-[450px] h-[320px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
       {/* ═══════════════════════════════════════════════════════════════
           PART 2: PAGE HEADER & METRICS
           ═══════════════════════════════════════════════════════════════ */}
@@ -170,7 +166,7 @@ export default function CompaniesPage({ navigate, initialSearch = "" }: Props) {
         </div>
 
         {/* ── Dynamic Interconnected Search & Filter Suite ── */}
-        <div className="w-full bg-white/90 backdrop-blur-xl rounded-2xl border border-slate-200/80 p-2 sm:p-2.5 shadow-[0_12px_36px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-6">
+        <div className="w-full bg-white rounded-2xl border border-slate-200 p-2 sm:p-2.5 shadow-[0_12px_36px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-6">
           {/* Search Input */}
           <div className="flex items-center gap-3 px-4 py-2.5 flex-1 min-w-0">
             <svg
@@ -249,7 +245,7 @@ export default function CompaniesPage({ navigate, initialSearch = "" }: Props) {
         </div>
 
         {/* ── Filter Pills & Segmented Sort Bar ── */}
-        <div className="bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/80 p-3.5 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-4">
+        <div className="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-4">
           {/* Industry Pills */}
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
             {INDUSTRY_PILLS.map((ind) => {
@@ -320,7 +316,7 @@ export default function CompaniesPage({ navigate, initialSearch = "" }: Props) {
           ═══════════════════════════════════════════════════════════════ */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-2">
         {filtered.length === 0 ? (
-          <div className="py-24 text-center bg-white/70 backdrop-blur-md rounded-3xl border border-slate-200/80 max-w-lg mx-auto p-8 shadow-xs">
+          <div className="py-24 text-center bg-white rounded-2xl border border-slate-200 max-w-lg mx-auto p-8 shadow-xs">
             <div className="w-16 h-16 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-3xl mx-auto mb-4">
               🏢
             </div>

@@ -312,7 +312,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
           <div className="flex items-center gap-3">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">Platform Control Center</h1>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
               Operational
             </span>
           </div>
@@ -331,7 +331,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               }`}
               title="Toggle 30-second live auto-refresh"
             >
-              <span className={`w-1.5 h-1.5 rounded-full ${autoRefresh ? 'bg-emerald-400 animate-pulse' : 'bg-slate-400'}`} />
+              <span className={`w-1.5 h-1.5 rounded-full ${autoRefresh ? 'bg-emerald-400' : 'bg-slate-400'}`} />
               Live (30s)
             </button>
             <button
@@ -371,7 +371,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
             <span className="text-slate-400 group-hover:text-indigo-600 transition-colors text-xs font-bold">→</span>
           </div>
           <div className="flex items-baseline justify-between mt-2">
-            <span className="text-3xl font-extrabold text-slate-900 tracking-tight font-mono">
+            <span className="text-3xl font-extrabold text-slate-900 tracking-tight tabular-nums">
               {companies.length || 17}
             </span>
             <Sparkline data={[12, 13, 14, 15, 15, 17]} color="#4F46E5" />
@@ -381,24 +381,21 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               ↑ +2 this week
             </span>
             <span className="text-slate-400">·</span>
-            <span className="text-slate-500 font-mono text-[10px]">+12.5% mo</span>
+            <span className="text-slate-500 text-[10px]">+12.5% mo</span>
           </div>
         </div>
 
         {/* Card 2: Pending Verifications */}
         <div
           onClick={() => navigate('admin-verifications')}
-          className="bg-white border border-amber-200/80 hover:border-amber-400 rounded-xl p-4 shadow-xs hover:shadow-md transition-all cursor-pointer group relative overflow-hidden bg-gradient-to-br from-white via-white to-amber-50/40"
+          className="bg-white border border-amber-200/80 hover:border-amber-400 rounded-xl p-4 shadow-xs hover:shadow-md transition-all cursor-pointer group relative overflow-hidden"
         >
           <div className="flex items-start justify-between">
             <span className="text-[11px] font-semibold text-amber-700 uppercase tracking-wider">Pending Review</span>
-            <span className="flex h-2 w-2 relative">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
-            </span>
+            <span className="inline-flex rounded-full h-2 w-2 bg-amber-500" />
           </div>
           <div className="flex items-baseline justify-between mt-2">
-            <span className="text-3xl font-extrabold text-amber-600 tracking-tight font-mono">
+            <span className="text-3xl font-extrabold text-amber-600 tracking-tight tabular-nums">
               {pendingCompanies.length}
             </span>
             <Sparkline data={[1, 3, 2, 4, 3, 2]} color="#D97706" />
@@ -420,7 +417,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
             <span className="text-slate-400 group-hover:text-emerald-600 transition-colors text-xs font-bold">→</span>
           </div>
           <div className="flex items-baseline justify-between mt-2">
-            <span className="text-3xl font-extrabold text-emerald-600 tracking-tight font-mono">
+            <span className="text-3xl font-extrabold text-emerald-600 tracking-tight tabular-nums">
               {approvedCompanies.length || 15}
             </span>
             <Sparkline data={[10, 11, 12, 13, 14, 15]} color="#059669" />
@@ -430,7 +427,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               88.2% rate
             </span>
             <span className="text-slate-400">·</span>
-            <span className="text-slate-500 font-mono text-[10px]">15 approved</span>
+            <span className="text-slate-500 text-[10px]">15 approved</span>
           </div>
         </div>
 
@@ -444,7 +441,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
             <span className="text-slate-400 group-hover:text-indigo-600 transition-colors text-xs font-bold">→</span>
           </div>
           <div className="flex items-baseline justify-between mt-2">
-            <span className="text-3xl font-extrabold text-indigo-600 tracking-tight font-mono">
+            <span className="text-3xl font-extrabold text-indigo-600 tracking-tight tabular-nums">
               {totalInternships}
             </span>
             <Sparkline data={[14, 15, 16, 18, 19, 20]} color="#4F46E5" />
@@ -454,7 +451,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               1.18 roles/company
             </span>
             <span className="text-slate-400">·</span>
-            <span className="text-slate-500 font-mono text-[10px]">Active</span>
+            <span className="text-slate-500 text-[10px]">Active</span>
           </div>
         </div>
 
@@ -468,7 +465,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
             <span className="text-slate-400 group-hover:text-emerald-600 transition-colors text-xs font-bold">→</span>
           </div>
           <div className="flex items-baseline justify-between mt-2">
-            <span className="text-3xl font-extrabold text-emerald-600 tracking-tight font-mono">
+            <span className="text-3xl font-extrabold text-emerald-600 tracking-tight tabular-nums">
               {reportedReviews.length}
             </span>
             <div className="w-9 h-9 rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
@@ -482,7 +479,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               Zero critical flags
             </span>
             <span className="text-slate-400">·</span>
-            <span className="text-slate-500 font-mono text-[10px]">Clean</span>
+            <span className="text-slate-500 text-[10px]">Clean</span>
           </div>
         </div>
       </div>
@@ -527,7 +524,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
                   >
                     {/* Tooltip */}
                     {isHovered && (
-                      <div className="absolute -top-12 z-20 bg-slate-900 text-white rounded-lg px-2.5 py-1.5 text-[11px] shadow-lg whitespace-nowrap pointer-events-none border border-slate-700 font-mono">
+                      <div className="absolute -top-12 z-20 bg-slate-900 text-white rounded-lg px-2.5 py-1.5 text-[11px] shadow-lg whitespace-nowrap pointer-events-none border border-slate-700 tabular-nums">
                         <div className="font-bold text-slate-200">{item.month}</div>
                         <div className="flex items-center gap-2 text-[10px]">
                           <span className="text-indigo-300">{item.listings} roles</span>
@@ -566,7 +563,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
               <span className="text-slate-600">
                 Peak hiring window: <span className="font-semibold text-slate-900">Oct – Nov 2026</span> (Highest student response density)
               </span>
-              <span className="font-mono text-emerald-700 font-semibold text-[11px]">
+              <span className="text-emerald-700 font-semibold text-[11px] tabular-nums">
                 Current Conversion: 14.2 apps / role
               </span>
             </div>
@@ -612,7 +609,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
 
               {/* Center Cutout Info */}
               <div className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
-                <span className="text-2xl font-extrabold text-slate-900 font-mono tracking-tight">17</span>
+                <span className="text-2xl font-extrabold text-slate-900 tabular-nums tracking-tight">17</span>
                 <span className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Companies</span>
                 <span className="text-[9px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-full mt-0.5 border border-emerald-200/60">
                   88.2% Verified
@@ -635,16 +632,16 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
                     <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: item.color }} />
                     <span className="text-slate-700 truncate max-w-[100px]">{item.label}</span>
                   </div>
-                  <span className="font-mono text-slate-900 font-semibold">{item.pct}%</span>
+                  <span className="tabular-nums text-slate-900 font-semibold">{item.pct}%</span>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
-            <span>Verified: <strong className="text-emerald-700 font-mono">15</strong></span>
-            <span>Pending: <strong className="text-amber-700 font-mono">2</strong></span>
-            <span>Rejected: <strong className="text-slate-700 font-mono">0</strong></span>
+            <span>Verified: <strong className="text-emerald-700 tabular-nums">15</strong></span>
+            <span>Pending: <strong className="text-amber-700 tabular-nums">2</strong></span>
+            <span>Rejected: <strong className="text-slate-700 tabular-nums">0</strong></span>
           </div>
         </div>
       </div>
@@ -655,9 +652,9 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
         <div className="lg:col-span-7 bg-white border border-slate-200/90 rounded-xl shadow-xs overflow-hidden">
           <div className="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/50">
             <div className="flex items-center gap-2.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse" />
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
               <h2 className="text-sm font-bold text-slate-900">High-Priority Verification Queue</h2>
-              <span className="text-[11px] font-semibold bg-amber-100 text-amber-800 rounded-full px-2 py-0.5 font-mono">
+              <span className="text-[11px] font-semibold bg-amber-100 text-amber-800 rounded-full px-2 py-0.5 tabular-nums">
                 {pendingCompanies.length} Pending
               </span>
             </div>
@@ -702,11 +699,11 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
                           </div>
                         </div>
                       </td>
-                      <td className="px-4 py-3.5 font-mono text-slate-600 text-[11px]">
+                      <td className="px-4 py-3.5 text-slate-600 text-[11px]">
                         {comp.submittedDate}
                       </td>
                       <td className="px-4 py-3.5">
-                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono text-[10px] font-medium border border-slate-200">
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[10px] font-medium border border-slate-200">
                           <svg className="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                           </svg>
@@ -786,9 +783,9 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
                       {act.description}
                     </div>
                     <div className="flex items-center gap-2 mt-1 text-[10px] text-slate-400">
-                      <span className="font-mono text-slate-500">{act.timeAgo}</span>
+                      <span className="text-slate-500">{act.timeAgo}</span>
                       <span>·</span>
-                      <span className="font-mono bg-slate-100 px-1.5 py-0.2 rounded text-slate-600">
+                      <span className="bg-slate-100 px-1.5 py-0.2 rounded text-slate-600">
                         admin@internprangon.com
                       </span>
                     </div>
@@ -799,7 +796,7 @@ export default function AdminDashboardPage({ navigate }: { navigate: Navigate })
           </div>
 
           <div className="p-3 bg-slate-50 border-t border-slate-100 text-center">
-            <span className="text-[11px] text-slate-500 font-mono">
+            <span className="text-[11px] text-slate-500">
               SOC-2 Type II Compliant Audit Logging Active · Node 01
             </span>
           </div>

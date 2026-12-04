@@ -199,7 +199,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
         <div>
           <div className="flex items-center gap-3">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">Companies Registration Directory</h1>
-            <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700 tabular-nums">
               {companies.length} Registered
             </span>
           </div>
@@ -388,7 +388,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                                 {company.registrationNo}
                               </span>
                             </div>
-                            <div className="text-[11px] text-slate-400 font-mono truncate">
+                            <div className="text-[11px] text-slate-400 truncate">
                               {company.website.replace('https://', '')}
                             </div>
                           </div>
@@ -411,7 +411,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                           </span>
                         ) : company.verificationStatus === 'pending' ? (
                           <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200/80">
-                            <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
                             Pending Review
                           </span>
                         ) : (
@@ -425,7 +425,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                       <td className="px-4 py-3.5">
                         <button
                           onClick={() => navigate('internships')}
-                          className="font-mono font-bold text-indigo-600 hover:text-indigo-800 hover:underline"
+                          className="font-bold text-indigo-600 hover:text-indigo-800 hover:underline tabular-nums"
                         >
                           {company.internshipCount || 0} active
                         </button>
@@ -434,7 +434,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                       {/* Peer Reviews */}
                       <td className="px-4 py-3.5">
                         <div className="flex items-center gap-1">
-                          <span className="font-mono font-bold text-slate-700">
+                          <span className="font-bold text-slate-700 tabular-nums">
                             {company.reviewCount ?? 0}
                           </span>
                           <span className="text-[10px] text-slate-400">reviews</span>
@@ -442,7 +442,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                       </td>
 
                       {/* Submitted Date */}
-                      <td className="px-4 py-3.5 font-mono text-slate-600 text-[11px]">
+                      <td className="px-4 py-3.5 text-slate-600 text-[11px]">
                         {company.submittedDate}
                       </td>
 
@@ -528,7 +528,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
 
         {/* Table Footer with Summary */}
         <div className="px-5 py-3.5 border-t border-slate-200/80 bg-slate-50/60 flex items-center justify-between text-xs text-slate-500">
-          <div className="font-mono">
+          <div>
             Showing <strong className="text-slate-800">{filtered.length}</strong> of {companies.length} enterprise records
           </div>
           {selectedCompanies.size > 0 && (
@@ -541,7 +541,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
 
       {/* Manual Enterprise Registration Modal */}
       {showAddModal && (
-        <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl p-6 max-w-lg w-full shadow-2xl border border-slate-200">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div>
@@ -638,7 +638,7 @@ export default function AdminCompaniesPage({ navigate }: Props) {
                   <span className="text-sm">📄</span>
                   <div>
                     <div className="text-xs font-bold text-slate-800">trade_license_2026.pdf</div>
-                    <div className="text-[10px] text-slate-400 font-mono">Simulated Authenticated Dossier · 1.8 MB</div>
+                    <div className="text-[10px] text-slate-400">Simulated Authenticated Dossier · 1.8 MB</div>
                   </div>
                 </div>
                 <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">

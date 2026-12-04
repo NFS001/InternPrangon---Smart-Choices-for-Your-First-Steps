@@ -96,7 +96,7 @@ export default function SavedPage({ navigate }: Props) {
       </div>
 
       {savedList.length === 0 ? (
-        <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-12 text-center shadow-sm">
+        <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center shadow-sm">
           <div className="text-4xl mb-3">🔖</div>
           <h2 className="text-base font-bold text-slate-800">No saved roles yet</h2>
           <p className="text-xs text-slate-500 mt-1 max-w-sm mx-auto">
@@ -116,7 +116,7 @@ export default function SavedPage({ navigate }: Props) {
             return (
               <div
                 key={internship.backendId || internship.id}
-                className="bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md transition-all flex flex-col sm:flex-row items-start justify-between gap-4"
+                className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs hover:shadow-md transition-all flex flex-col sm:flex-row items-start justify-between gap-4"
               >
                 <div className="flex items-start gap-4 flex-1 min-w-0">
                   <CompanyLogo name={internship.company} size={46} className="shadow-xs shrink-0" />

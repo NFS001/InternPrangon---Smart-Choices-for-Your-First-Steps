@@ -192,11 +192,7 @@ export default function App() {
 
       {/* Student layout */}
       {isStudent && (
-        <div className="flex min-h-screen bg-[#F8FAFC] relative selection:bg-indigo-500 selection:text-white">
-          {/* Subtle Ambient Background Aura Glows */}
-          <div className="fixed top-0 left-1/3 w-[650px] h-[380px] bg-indigo-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-          <div className="fixed top-96 right-1/4 w-[500px] h-[340px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+        <div className="flex min-h-screen bg-[#fafaf9] relative selection:bg-indigo-600 selection:text-white">
           <StudentSidebar currentPage={page} navigate={navigate} onLogout={handleLogout} currentUser={currentUser} />
           <main className="flex-1 min-w-0 bg-transparent pb-16 md:pb-0 font-sans"
             style={{ opacity: transitioning ? 0 : 1, transition: 'opacity 0.16s ease' }}
@@ -214,11 +210,7 @@ export default function App() {
 
       {/* Company layout */}
       {isCompany && (
-        <div className="flex min-h-screen bg-[#F8FAFC] relative selection:bg-indigo-500 selection:text-white">
-          {/* Subtle Ambient Background Aura Glows */}
-          <div className="fixed top-0 left-1/3 w-[650px] h-[380px] bg-indigo-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-          <div className="fixed top-96 right-1/4 w-[500px] h-[340px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+        <div className="flex min-h-screen bg-[#fafaf9] relative selection:bg-indigo-600 selection:text-white">
           <CompanySidebar currentPage={page} navigate={navigate} onLogout={handleLogout} currentUser={currentUser} />
           <main className="flex-1 min-w-0 bg-transparent pb-16 md:pb-0 font-sans"
             style={{ opacity: transitioning ? 0 : 1, transition: 'opacity 0.16s ease' }}

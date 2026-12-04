@@ -25,25 +25,25 @@ const PERKS = [
     icon: "🎓",
     title: "Mentorship from Senior Leaders",
     desc: "1-on-1 weekly guidance from principal architects and engineering directors.",
-    bg: "bg-blue-50/80 border-blue-100",
+    bg: "bg-blue-50",
   },
   {
     icon: "💻",
     title: "Live Production System Experience",
     desc: "Deploy code directly to production clusters serving thousands of active users.",
-    bg: "bg-purple-50/80 border-purple-100",
+    bg: "bg-purple-50",
   },
   {
     icon: "📜",
     title: "University-Recognized Certificate",
     desc: "Official BRAC and accredited university internship credits and recommendation.",
-    bg: "bg-emerald-50/80 border-emerald-100",
+    bg: "bg-emerald-50",
   },
   {
     icon: "⏰",
     title: "Flexible Hours & Hybrid Fridays",
     desc: "Work in harmony with your class schedules, exams, and project submissions.",
-    bg: "bg-orange-50/80 border-orange-100",
+    bg: "bg-orange-50",
   },
 ];
 
@@ -292,11 +292,7 @@ export default function InternshipDetailPage({
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 left-1/3 w-[600px] h-[400px] bg-indigo-500/6 rounded-full blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-96 right-1/4 w-[500px] h-[350px] bg-orange-500/6 rounded-full blur-[130px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white">
       {/* ═══════════════════════════════════════════════════════════════
           TOP BREADCRUMB & BACK NAVIGATION
           ═══════════════════════════════════════════════════════════════ */}
@@ -358,7 +354,7 @@ export default function InternshipDetailPage({
               ───────────────────────────────────────────────────────────── */}
           <div className="flex flex-col gap-8 min-w-0">
             {/* 1. Role Hero Header Card with Photographic Cover Banner */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
               {/* 16:9 Rounded Photographic Top Banner */}
               <div className="relative w-full h-56 sm:h-72 overflow-hidden bg-slate-900">
                 <img
@@ -367,7 +363,7 @@ export default function InternshipDetailPage({
                   className="w-full h-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
-                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-xs font-semibold border border-white/20">
+                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0F172A] text-white text-xs font-semibold border border-slate-700">
                   🏢 Tech Operations Hub
                 </span>
               </div>
@@ -383,7 +379,7 @@ export default function InternshipDetailPage({
                   {/* Verification Badge */}
                   <div className="flex items-center gap-2">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                      <span className="w-2 h-2 rounded-full bg-emerald-500" />
                       Verified Employer
                     </span>
                   </div>
@@ -425,7 +421,7 @@ export default function InternshipDetailPage({
             </div>
 
             {/* 2. "About this internship" */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
               <h2 className="text-xl font-bold text-[#0F172A] mb-4">About this internship</h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 {intern.description}
@@ -433,7 +429,7 @@ export default function InternshipDetailPage({
             </div>
 
             {/* 3. "Key Responsibilities" & "Requirements" with Custom Styled Checkmarks */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs flex flex-col gap-8">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs flex flex-col gap-8">
               {/* Key Responsibilities */}
               <div>
                 <h2 className="text-xl font-bold text-[#0F172A] mb-4">Key Responsibilities</h2>
@@ -466,10 +462,9 @@ export default function InternshipDetailPage({
             </div>
 
             {/* 4. "What We Offer" (Perks & Culture Bento) */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
               <div className="mb-6">
-                <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Growth & Support</span>
-                <h2 className="text-xl font-bold text-[#0F172A] mt-1">What We Offer</h2>
+                <h2 className="text-xl font-bold text-[#0F172A]">What We Offer</h2>
                 <p className="text-xs sm:text-sm text-slate-500 mt-1">
                   Internships at {intern.company} are designed for rapid personal progression and verified career impact.
                 </p>
@@ -479,7 +474,7 @@ export default function InternshipDetailPage({
                 {PERKS.map((perk) => (
                   <div
                     key={perk.title}
-                    className={`rounded-2xl p-5 border ${perk.bg} flex flex-col justify-between transition-all hover:shadow-xs`}
+                    className={`rounded-xl p-5 ${perk.bg} flex flex-col justify-between transition-all hover:shadow-xs`}
                   >
                     <span className="text-2xl mb-3">{perk.icon}</span>
                     <div>
@@ -492,10 +487,9 @@ export default function InternshipDetailPage({
             </div>
 
             {/* 5. NEW "Life at the Workplace" Photo Grid */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
               <div className="mb-6">
-                <span className="text-xs font-bold text-[#F97316] uppercase tracking-widest">Culture & Community</span>
-                <h2 className="text-xl font-bold text-[#0F172A] mt-1">Life at the Workplace</h2>
+                <h2 className="text-xl font-bold text-[#0F172A]">Life at the Workplace</h2>
                 <p className="text-xs sm:text-sm text-slate-500 mt-1">
                   Experience real-world impact inside Bangladesh's top B2B supply chain ecosystem.
                 </p>
@@ -553,11 +547,11 @@ export default function InternshipDetailPage({
               ───────────────────────────────────────────────────────────── */}
           <div className="sticky top-20 flex flex-col gap-6">
             {/* 1. Sticky Application Action Card */}
-            <div className="bg-white/95 backdrop-blur-xl rounded-3xl border border-slate-200/90 p-6 sm:p-7 shadow-[0_12px_40px_rgba(15,23,42,0.06)]">
-              {/* Application Status Radar Dot */}
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-[0_12px_40px_rgba(15,23,42,0.06)]">
+              {/* Application Status Dot */}
               <div className="flex items-center justify-between pb-4 border-b border-slate-100 mb-5">
-                <span className="inline-flex items-center gap-2 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/80">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="inline-flex items-center gap-2 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
                   Active Application Window
                 </span>
                 <span className="text-xs font-semibold text-slate-400">⚡ Fast Review</span>
@@ -566,7 +560,7 @@ export default function InternshipDetailPage({
               {/* Key Specs Grid */}
               <div className="space-y-3.5 mb-6">
                 {/* Compensation Pill */}
-                <div className="flex items-center justify-between p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200/60">
+                <div className="flex items-center justify-between p-3 rounded-xl bg-emerald-50">
                   <span className="text-xs font-semibold text-emerald-800">Monthly Compensation</span>
                   <span className="text-sm font-black text-emerald-700">{intern.stipend}</span>
                 </div>
@@ -633,7 +627,7 @@ export default function InternshipDetailPage({
             </div>
 
             {/* 2. "About Employer" Card & Mini Map Preview */}
-            <div className="bg-white/95 backdrop-blur-xl rounded-3xl border border-slate-200/90 p-6 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
               {/* Header with Company Logo & Name */}
               <div className="flex items-center gap-3.5 mb-4">
                 <CompanyLogo name={intern.company} size={46} />
@@ -650,11 +644,11 @@ export default function InternshipDetailPage({
 
               {/* Metadata Badges */}
               <div className="grid grid-cols-2 gap-2 text-xs mb-5">
-                <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+                <div className="p-2.5 rounded-xl bg-slate-50">
                   <span className="text-[10px] text-slate-400 block font-semibold uppercase">Company Size</span>
                   <span className="font-bold text-slate-800">{matchedCompany.employees}</span>
                 </div>
-                <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+                <div className="p-2.5 rounded-xl bg-slate-50">
                   <span className="text-[10px] text-slate-400 block font-semibold uppercase">Founded</span>
                   <span className="font-bold text-slate-800">{matchedCompany.founded}</span>
                 </div>
@@ -676,12 +670,12 @@ export default function InternshipDetailPage({
                     {/* Water / Greenery Patch */}
                     <path d="M 0 0 L 60 0 L 40 40 L 0 30 Z" fill="#E0F2FE" />
                     <rect x="220" y="10" width="70" height="30" rx="6" fill="#DCFCE7" />
-                    {/* Location Pin with Pulse */}
-                    <circle cx="150" cy="55" r="14" fill="rgba(99, 102, 241, 0.2)" className="animate-ping" />
+                    {/* Location Pin */}
+                    <circle cx="150" cy="55" r="14" fill="rgba(99, 102, 241, 0.2)" />
                     <circle cx="150" cy="55" r="8" fill="#4F46E5" />
                     <circle cx="150" cy="55" r="3" fill="#FFFFFF" />
                   </svg>
-                  <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-xs text-[10px] font-bold text-slate-800 shadow-xs border border-slate-200">
+                  <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-lg bg-white text-[10px] font-bold text-slate-800 shadow-xs border border-slate-200">
                     📍 Tejgaon Industrial Area, Dhaka
                   </div>
                 </div>

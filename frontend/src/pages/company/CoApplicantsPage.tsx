@@ -397,7 +397,7 @@ export default function CoApplicantsPage({ navigate: _navigate, internshipId }: 
                   )}
                   {candidate.status === "Interviewing" && (
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-300 shadow-2xs">
-                      <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                      <span className="w-2 h-2 rounded-full bg-amber-500" />
                       🟡 Interviewing
                     </span>
                   )}
@@ -501,8 +501,8 @@ export default function CoApplicantsPage({ navigate: _navigate, internshipId }: 
 
       {/* Schedule Interview Modal */}
       {interviewModalCandidate && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl p-6 lg:p-8 max-w-md w-full shadow-2xl space-y-4 animate-scale-up">
+        <div className="fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl p-6 lg:p-8 max-w-md w-full shadow-2xl space-y-4 animate-scale-up">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <h3 className="font-extrabold text-base text-slate-900">
                 Schedule Interview with {interviewModalCandidate.name}
@@ -578,8 +578,8 @@ export default function CoApplicantsPage({ navigate: _navigate, internshipId }: 
 
       {/* Reject Modal */}
       {rejectModalCandidate && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl p-6 lg:p-8 max-w-sm w-full shadow-2xl space-y-4 animate-scale-up text-center">
+        <div className="fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl p-6 lg:p-8 max-w-sm w-full shadow-2xl space-y-4 animate-scale-up text-center">
             <div className="w-12 h-12 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center text-xl mx-auto">
               ⚠️
             </div>
@@ -609,8 +609,8 @@ export default function CoApplicantsPage({ navigate: _navigate, internshipId }: 
 
       {/* View Full Profile Drawer/Modal */}
       {profileModalCandidate && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 overflow-y-auto">
-          <div className="bg-white rounded-3xl p-6 lg:p-8 max-w-2xl w-full shadow-2xl my-8 space-y-5 animate-scale-up max-h-[90vh] overflow-y-auto">
+        <div className="fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4 overflow-y-auto">
+          <div className="bg-white rounded-2xl p-6 lg:p-8 max-w-2xl w-full shadow-2xl my-8 space-y-5 animate-scale-up max-h-[90vh] overflow-y-auto">
             <div className="flex items-start justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-indigo-200 shadow-sm shrink-0 bg-slate-100">

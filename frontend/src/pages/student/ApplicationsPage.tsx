@@ -284,7 +284,7 @@ export default function ApplicationsPage({ navigate }: Props) {
       {/* Detailed Application Cards */}
       <div className="space-y-6">
         {filteredApps.length === 0 ? (
-          <div className="bg-white/90 backdrop-blur-md rounded-2xl border border-slate-200/80 p-12 text-center">
+          <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center">
             <div className="text-4xl mb-3">📁</div>
             <h3 className="text-base font-bold text-slate-800">No applications in this view</h3>
             <p className="text-xs text-slate-500 mt-1 max-w-sm mx-auto">
@@ -301,7 +301,7 @@ export default function ApplicationsPage({ navigate }: Props) {
           filteredApps.map((app) => (
             <div
               key={app.id}
-              className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md transition-all space-y-5"
+              className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-all space-y-5"
             >
               {/* Card Top: Logo, Info, Badges */}
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
@@ -333,7 +333,7 @@ export default function ApplicationsPage({ navigate }: Props) {
                 <div className="shrink-0 self-start">
                   {app.status === "Interviewing" && (
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-300 shadow-sm">
-                      <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                      <span className="w-2 h-2 rounded-full bg-amber-500" />
                       🟡 Interviewing
                     </span>
                   )}
@@ -364,7 +364,7 @@ export default function ApplicationsPage({ navigate }: Props) {
               </div>
 
               {/* Modern 4-Stage Horizontal Stepper Bar */}
-              <div className="bg-slate-50/70 border border-slate-200/70 rounded-xl p-4 sm:p-5">
+              <div className="bg-slate-50 rounded-xl p-4 sm:p-5">
                 <div className="relative flex items-center justify-between">
                   {/* Background Track Line */}
                   <div className="absolute left-6 right-6 top-4 h-1 bg-slate-200 -z-0" />
@@ -398,7 +398,7 @@ export default function ApplicationsPage({ navigate }: Props) {
                             isPassed
                               ? "bg-indigo-600 text-white"
                               : isCurrent
-                              ? "bg-emerald-500 text-white ring-4 ring-emerald-100 animate-pulse"
+                              ? "bg-emerald-500 text-white ring-4 ring-emerald-100"
                               : "bg-white border-2 border-slate-300 text-slate-400"
                           }`}
                         >
@@ -437,12 +437,12 @@ export default function ApplicationsPage({ navigate }: Props) {
               {/* Active Stage Detail Callout */}
               {app.alertNote && (
                 <div
-                  className={`p-4 rounded-xl border flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs ${
+                  className={`p-4 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs ${
                     app.alertNote.type === "interview"
-                      ? "bg-indigo-50/70 border-indigo-200/80 text-indigo-950"
+                      ? "bg-indigo-50 text-indigo-950"
                       : app.alertNote.type === "info"
-                      ? "bg-blue-50/70 border-blue-200/80 text-blue-950"
-                      : "bg-slate-50 border-slate-200 text-slate-700"
+                      ? "bg-blue-50 text-blue-950"
+                      : "bg-slate-50 text-slate-700"
                   }`}
                 >
                   <div className="flex items-center gap-2 font-medium">

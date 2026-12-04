@@ -18,8 +18,8 @@ function Wordmark({ size = 'md', variant = 'default' }: { size?: 'sm' | 'md' | '
       <span className={`font-display italic ${dark}`} style={{ fontVariationSettings: "'opsz' 144, 'wght' 800" }}>
         Intern
       </span>
-      <span className="font-sans not-italic bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 bg-clip-text text-transparent ml-[2px]">Prangon</span>
-      <span className="w-[0.22em] h-[0.22em] rounded-full bg-gradient-to-r from-orange-500 to-amber-500 ml-[0.12em] mb-[0.25em] shrink-0 shadow-sm shadow-orange-500/30" />
+      <span className="font-sans not-italic text-[#EA580C] ml-[2px]">Prangon</span>
+      <span className="w-[0.22em] h-[0.22em] rounded-full bg-[#F97316] ml-[0.12em] mb-[0.25em] shrink-0" />
     </div>
   );
 }
@@ -603,7 +603,7 @@ function CardsSection() {
             <div className="flex-1 min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
                 <h3 className="text-sm font-bold text-neutral-900 group-hover:text-brand-700 transition-colors">Data Analyst Intern</h3>
-                <span className="px-2 py-0.5 text-[10px] font-bold bg-danger-50 text-danger-600 border border-danger-200 rounded-full animate-pulse">Closing Soon</span>
+                <span className="px-2 py-0.5 text-[10px] font-bold bg-danger-50 text-danger-600 border border-danger-200 rounded-full">Closing Soon</span>
                 <span className="px-2 py-0.5 text-[10px] font-bold bg-success-50 text-success-700 border border-success-200 rounded-full">Paid</span>
               </div>
               <p className="text-xs text-neutral-500 mt-0.5">DataNest BD · <span className="text-danger-600 font-semibold">5 days left</span></p>

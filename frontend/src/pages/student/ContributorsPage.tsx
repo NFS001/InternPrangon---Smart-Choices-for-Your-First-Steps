@@ -222,8 +222,7 @@ export default function ContributorsPage({ navigate }: Props) {
       </div>
 
       {/* 1. Personal Contribution Status Card */}
-      <div className="rounded-2xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 border border-slate-800 p-6 md:p-8 text-white shadow-xl relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="rounded-2xl bg-slate-900 border border-slate-800 p-6 md:p-8 text-white shadow-xl relative overflow-hidden">
 
         <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6">
           {/* Left: Avatar + Student Info */}
@@ -239,7 +238,7 @@ export default function ContributorsPage({ navigate }: Props) {
                   }}
                 />
               ) : null}
-              <div className="absolute inset-0 -z-10 bg-gradient-to-br from-indigo-600 to-orange-500 flex items-center justify-center font-bold text-white text-lg">
+              <div className="absolute inset-0 -z-10 bg-indigo-600 flex items-center justify-center font-bold text-white text-lg">
                 {myInitials}
               </div>
             </div>
@@ -269,7 +268,7 @@ export default function ContributorsPage({ navigate }: Props) {
             </div>
             <div className="w-full bg-slate-800 rounded-full h-3 p-0.5 overflow-hidden border border-slate-700/60">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-indigo-400 to-orange-500 transition-all duration-700"
+                className="h-full rounded-full bg-indigo-500 transition-all duration-700"
                 style={{ width: `${Math.min(100, Math.max(10, (points / 100) * 100))}%` }}
               />
             </div>
@@ -332,7 +331,7 @@ export default function ContributorsPage({ navigate }: Props) {
       </div>
 
       {/* 3. Top Contributors Leaderboard Table */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm space-y-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
           <div>
             <h2 className="text-base font-bold text-slate-900">Top Contributors</h2>
@@ -475,7 +474,7 @@ export default function ContributorsPage({ navigate }: Props) {
           {/* Action 1: Write a Review */}
           <div
             onClick={() => navigate("write-review")}
-            className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
+            className="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center justify-between mb-2">
@@ -500,7 +499,7 @@ export default function ContributorsPage({ navigate }: Props) {
           {/* Action 2: Share Interview Experience */}
           <div
             onClick={() => navigate("write-review")}
-            className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
+            className="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center justify-between mb-2">
@@ -525,7 +524,7 @@ export default function ContributorsPage({ navigate }: Props) {
           {/* Action 3: Contribute Stipend Data */}
           <div
             onClick={() => navigate("write-review")}
-            className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
+            className="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs hover:shadow-md hover:border-indigo-300 transition-all cursor-pointer group flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center justify-between mb-2">

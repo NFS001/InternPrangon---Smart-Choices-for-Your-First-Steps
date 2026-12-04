@@ -436,14 +436,10 @@ export default function ReviewsPage({
   }, [allReviews, tab, search, sortBy, helpfulSet, deletedIds]);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 left-1/4 w-[650px] h-[380px] bg-indigo-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-64 right-1/4 w-[500px] h-[340px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="fixed top-6 right-6 z-50 bg-[#0F172A]/90 backdrop-blur-md text-white px-5 py-3 rounded-2xl shadow-2xl text-xs font-semibold flex items-center gap-2.5 border border-white/10 animate-fade-in">
+        <div className="fixed top-6 right-6 z-50 bg-[#0F172A] text-white px-5 py-3 rounded-2xl shadow-2xl text-xs font-semibold flex items-center gap-2.5 border border-slate-700 animate-fade-in">
           <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0" />
           <span>{toastMessage}</span>
         </div>
@@ -461,15 +457,10 @@ export default function ReviewsPage({
           PART 1: HEADER & DYNAMIC FILTERS
           ═══════════════════════════════════════════════════════════════ */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
-        {/* Section Tag */}
-        <p className="text-xs font-black uppercase tracking-[0.18em] text-[#F97316] mb-3">
-          STUDENT VOICES
-        </p>
-
-        {/* Headline with Indigo gradient accent */}
+        {/* Headline with Indigo accent */}
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0F172A] tracking-tight mb-3">
           Real reviews.{' '}
-          <span className="bg-gradient-to-r from-[#4F46E5] to-[#6366F1] bg-clip-text text-transparent">
+          <span className="text-[#4F46E5]">
             Honest experiences.
           </span>
         </h1>
@@ -480,7 +471,7 @@ export default function ReviewsPage({
         </p>
 
         {/* Filter Toolbar */}
-        <div className="mt-8 bg-white/90 backdrop-blur-xl rounded-2xl border border-slate-200/80 p-2 sm:p-2.5 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
+        <div className="mt-8 bg-white rounded-2xl border border-slate-200 p-2 sm:p-2.5 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
           {/* Left Segmented Pills */}
           <div className="flex items-center gap-1.5 p-1 bg-slate-100 rounded-xl overflow-x-auto shrink-0">
             <button
@@ -562,7 +553,7 @@ export default function ReviewsPage({
               ───────────────────────────────────────────────────────────── */}
           <div className="space-y-6 min-w-0">
             {filtered.length === 0 ? (
-              <div className="py-20 text-center bg-white/70 backdrop-blur-md rounded-3xl border border-slate-200/80 p-8 shadow-xs">
+              <div className="py-20 text-center bg-white rounded-2xl border border-slate-200 p-8 shadow-xs">
                 <div className="w-16 h-16 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-3xl mx-auto mb-4">
                   💬
                 </div>
@@ -586,7 +577,7 @@ export default function ReviewsPage({
                 return (
                   <article
                     key={rev.id}
-                    className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-md transition-all duration-200"
+                    className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-md transition-all duration-200"
                   >
                     {/* ── Card Header ── */}
                     <div className="flex items-start justify-between gap-4 pb-5 border-b border-slate-100">
@@ -655,7 +646,7 @@ export default function ReviewsPage({
 
                       {/* Interview Stages Pipeline (if interview type) */}
                       {rev.rounds && rev.rounds.length > 0 && (
-                        <div className="bg-slate-50/80 rounded-2xl p-4 border border-slate-200/80">
+                        <div className="bg-slate-50 rounded-xl p-4">
                           <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-2">
                             Interview Stages & Evaluation:
                           </span>
@@ -681,7 +672,7 @@ export default function ReviewsPage({
 
                       {/* Questions Asked & Prep Tips (if present) */}
                       {rev.questions && (
-                        <div className="bg-indigo-50/50 rounded-2xl p-4 border border-indigo-100 text-xs">
+                        <div className="bg-indigo-50 rounded-xl p-4 text-xs">
                           <span className="font-bold text-indigo-800 block mb-1">
                             💬 Technical Questions Encountered:
                           </span>
@@ -695,7 +686,7 @@ export default function ReviewsPage({
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
                         {/* The Good (Pros) */}
                         {rev.pros && rev.pros.length > 0 && (
-                          <div className="rounded-2xl p-4 bg-emerald-50/30 border-l-4 border-emerald-500 border border-emerald-100/60">
+                          <div className="rounded-xl p-4 bg-emerald-50/60 border-l-4 border-emerald-500">
                             <span className="text-xs font-extrabold text-emerald-700 block mb-2 uppercase tracking-wide">
                               ✓ The Good (Pros)
                             </span>
@@ -712,7 +703,7 @@ export default function ReviewsPage({
 
                         {/* The Challenges (Cons) */}
                         {rev.cons && rev.cons.length > 0 && (
-                          <div className="rounded-2xl p-4 bg-amber-50/30 border-l-4 border-amber-500 border border-amber-100/60">
+                          <div className="rounded-xl p-4 bg-amber-50/60 border-l-4 border-amber-500">
                             <span className="text-xs font-extrabold text-amber-700 block mb-2 uppercase tracking-wide">
                               △ The Challenges (Cons)
                             </span>
@@ -730,7 +721,7 @@ export default function ReviewsPage({
 
                       {/* Advice to Future Applicants */}
                       {rev.advice && (
-                        <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 text-xs text-slate-700">
+                        <div className="p-3.5 rounded-xl bg-slate-50 text-xs text-slate-700">
                           <span className="font-bold text-slate-900 block mb-0.5">
                             💡 Advice to Future Applicants:
                           </span>
@@ -741,7 +732,7 @@ export default function ReviewsPage({
 
                     {/* ── Sub-Rating Metrics Bar ── */}
                     {rev.subRatings && (
-                      <div className="py-3 px-4 rounded-xl bg-slate-50/80 border border-slate-100 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-600">
+                      <div className="py-3 px-4 rounded-xl bg-slate-50 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-600">
                         <div className="flex items-center gap-1.5">
                           <span className="text-slate-400">Mentorship:</span>
                           <span className="font-black text-slate-800">{rev.subRatings.mentorship}/5</span>
@@ -812,8 +803,7 @@ export default function ReviewsPage({
               ───────────────────────────────────────────────────────────── */}
           <aside className="sticky top-20 flex flex-col gap-6">
             {/* Card 1: "Share Your Experience" CTA (Deep Indigo card) */}
-            <div className="rounded-3xl bg-gradient-to-br from-[#4F46E5] to-[#4338CA] p-6 text-white shadow-lg shadow-indigo-500/20 relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-44 h-44 rounded-full bg-white/10 blur-2xl pointer-events-none" />
+            <div className="rounded-2xl bg-[#4F46E5] p-6 text-white shadow-lg shadow-indigo-500/20 relative overflow-hidden">
               <div className="relative">
                 <span className="w-9 h-9 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg mb-3">
                   ✍️
@@ -838,7 +828,7 @@ export default function ReviewsPage({
             </div>
 
             {/* Card 2: "Top Rated Companies for Interns" */}
-            <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/90 p-6 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
               <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
                 <h3 className="text-sm font-black text-[#0F172A] uppercase tracking-wider">
                   Top Rated Companies
@@ -880,7 +870,7 @@ export default function ReviewsPage({
             </div>
 
             {/* Card 3: "Review Integrity & Privacy Guarantee" */}
-            <div className="bg-white/90 backdrop-blur-md rounded-3xl border border-slate-200/90 p-5 shadow-xs flex items-start gap-3.5">
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex items-start gap-3.5">
               <div className="w-10 h-10 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 shrink-0">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />

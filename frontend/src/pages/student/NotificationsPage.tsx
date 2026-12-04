@@ -196,7 +196,7 @@ export default function NotificationsPage({ navigate }: Props) {
             className={`rounded-2xl p-5 border transition-all shadow-xs hover:shadow-md flex flex-col sm:flex-row items-start justify-between gap-4 ${
               item.isUnread
                 ? "bg-indigo-50/30 border-indigo-200/90 ring-1 ring-indigo-400/20"
-                : "bg-white/95 backdrop-blur-md border-slate-200/80"
+                : "bg-white border-slate-200"
             }`}
           >
             {/* Left: Real Brand Logo with Overlay Badge */}

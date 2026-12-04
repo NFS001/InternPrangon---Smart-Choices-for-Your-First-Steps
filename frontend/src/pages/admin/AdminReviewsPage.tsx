@@ -308,7 +308,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
         <div>
           <div className="flex items-center gap-3">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">Review Reports & Content Moderation</h1>
-            <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700 tabular-nums">
               {totalCount} Total Flags
             </span>
           </div>
@@ -326,7 +326,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
       </div>
 
       {/* Permanent Privacy Safeguard Banner */}
-      <div className="bg-gradient-to-r from-indigo-900 to-slate-900 text-white rounded-xl p-4 my-6 shadow-sm border border-indigo-800/60 flex items-start gap-3">
+      <div className="bg-slate-900 text-white rounded-xl p-4 my-6 shadow-sm border border-slate-800 flex items-start gap-3">
         <div className="w-8 h-8 rounded-lg bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-indigo-300 text-base shrink-0 mt-0.5">
           🔒
         </div>
@@ -453,7 +453,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
                     <td className="px-5 py-3.5 max-w-sm">
                       <div className="flex items-center gap-2 mb-1">
                         <StarRating rating={report.rating} />
-                        <span className="font-mono text-[10px] text-slate-400">
+                        <span className="text-[10px] text-slate-400">
                           {report.reviewDate}
                         </span>
                       </div>
@@ -499,7 +499,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
                         </span>
                       ) : (
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
-                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
                           Pending Review
                         </span>
                       )}
@@ -546,7 +546,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
 
       {/* Inspect Context Modal */}
       {selectedReport && (
-        <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl p-6 max-w-lg w-full shadow-2xl border border-slate-200">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
@@ -595,7 +595,7 @@ export default function AdminReviewsPage({ navigate, reportId }: Props) {
                 </div>
                 <div className="text-right">
                   <div className="text-[10px] uppercase font-bold text-indigo-700">Date Flagged</div>
-                  <div className="font-mono text-slate-800">{selectedReport.reportedDate}</div>
+                  <div className="text-slate-800">{selectedReport.reportedDate}</div>
                 </div>
               </div>
             </div>

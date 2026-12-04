@@ -264,15 +264,13 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       )}
 
       {/* 1. Profile Header Showcase */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 md:p-8 shadow-sm relative overflow-hidden">
-        {/* Soft Ambient Corner Accent */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm relative overflow-hidden">
 
         <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
             {/* Student Headshot in Squircle Frame with Camera Badge */}
             <div className="relative group shrink-0">
-              <div className="w-24 h-24 rounded-3xl overflow-hidden border-2 border-indigo-500/30 shadow-md bg-slate-100 relative flex items-center justify-center">
+              <div className="w-24 h-24 rounded-2xl overflow-hidden border-2 border-indigo-500/30 shadow-md bg-slate-100 relative flex items-center justify-center">
                 {avatarSrc ? (
                   <img
                     src={avatarSrc}
@@ -283,7 +281,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
                     }}
                   />
                 ) : null}
-                <div className="absolute inset-0 -z-10 bg-gradient-to-tr from-indigo-600 to-orange-500 flex items-center justify-center text-white text-2xl font-bold">
+                <div className="absolute inset-0 -z-10 bg-indigo-600 flex items-center justify-center text-white text-2xl font-bold">
                   {initials}
                 </div>
               </div>
@@ -386,7 +384,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       </div>
 
       {/* 2. Profile Completion Widget */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-5 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3.5">
           <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-200 flex items-center justify-center text-lg font-bold shrink-0">
             ✓
@@ -412,7 +410,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       </div>
 
       {/* 3. About & Bio Card */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm space-y-3">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider">
             About & Bio
@@ -460,7 +458,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       </div>
 
       {/* 4. Verified Skills Matrix */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm space-y-5">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
           <div>
             <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider">
@@ -545,7 +543,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       </div>
 
       {/* 5. Resume & Portfolio Vault */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm space-y-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider">
@@ -573,7 +571,7 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
         {/* Elevated Document Preview Card */}
         <div
           onClick={() => setIsPreviewOpen(true)}
-          className="p-4 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-slate-100/70 cursor-pointer transition flex flex-col sm:flex-row sm:items-center justify-between gap-4 group"
+          className="p-4 rounded-xl bg-slate-50 hover:bg-slate-100 cursor-pointer transition flex flex-col sm:flex-row sm:items-center justify-between gap-4 group"
         >
           <div className="flex items-start gap-3.5">
             {/* Red SVG PDF Icon Container */}
@@ -639,25 +637,25 @@ export default function ProfilePage({ navigate: _navigate, currentUser }: Props)
       </div>
 
       {/* 6. Academic Credentials Card */}
-      <div className="bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200/80 p-6 shadow-sm space-y-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
         <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider pb-2 border-b border-slate-100">
           Academic Credentials
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50">
+          <div className="p-4 rounded-xl bg-slate-50">
             <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Institution</p>
             <p className="font-bold text-slate-900 text-sm mt-1">BRAC University</p>
             <p className="text-xs text-slate-500">Mohakhali, Dhaka, Bangladesh</p>
           </div>
 
-          <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50">
+          <div className="p-4 rounded-xl bg-slate-50">
             <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Degree & Major</p>
             <p className="font-bold text-slate-900 text-sm mt-1">B.Sc. in Computer Science</p>
             <p className="text-xs text-slate-500">School of Data and Sciences</p>
           </div>
 
-          <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50">
+          <div className="p-4 rounded-xl bg-slate-50">
             <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Expected Graduation</p>
             <p className="font-bold text-indigo-600 text-sm mt-1">Class of 2026</p>
             <p className="text-xs text-slate-500">CGPA: 3.82 / 4.00 (Dean's List)</p>

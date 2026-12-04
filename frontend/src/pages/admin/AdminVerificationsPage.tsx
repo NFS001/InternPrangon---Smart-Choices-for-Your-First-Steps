@@ -297,7 +297,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
         {/* Top Breadcrumbs */}
         <div className="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-slate-200/80 mb-6">
-          <div className="flex items-center gap-2 text-xs font-mono">
+          <div className="flex items-center gap-2 text-xs">
             <button
               onClick={() => setSelectedId(null)}
               className="text-indigo-600 hover:text-indigo-800 font-bold flex items-center gap-1.5 transition-colors"
@@ -319,7 +319,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
               </span>
             ) : isPending ? (
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
                 Pending Superadmin Review
               </span>
             ) : (
@@ -346,7 +346,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                         {selected.registrationNo}
                       </span>
                     </div>
-                    <div className="text-xs text-slate-400 font-mono mt-0.5">
+                    <div className="text-xs text-slate-400 mt-0.5">
                       {selected.website}
                     </div>
                   </div>
@@ -354,7 +354,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
                 <div className="text-left sm:text-right">
                   <div className="text-[10px] text-slate-400 uppercase font-semibold">Submitted On</div>
-                  <div className="text-xs font-mono font-bold text-slate-800">{selected.submittedDate}</div>
+                  <div className="text-xs font-bold text-slate-800">{selected.submittedDate}</div>
                 </div>
               </div>
 
@@ -373,7 +373,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                   <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">
                     Official Corporate Email
                   </span>
-                  <div className="font-semibold text-slate-800 font-mono truncate flex items-center justify-between">
+                  <div className="font-semibold text-slate-800 truncate flex items-center justify-between">
                     <span>{selected.email}</span>
                     <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
                       🟢 Domain Matches
@@ -408,7 +408,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                   <h3 className="text-sm font-bold text-slate-900">Submitted Compliance Documents</h3>
                   <p className="text-xs text-slate-400">Cryptographically verifiable government and regulatory filings</p>
                 </div>
-                <span className="font-mono text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-md border border-indigo-100">
+                <span className="text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-md border border-indigo-100">
                   2 Files Attached
                 </span>
               </div>
@@ -416,7 +416,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
               {/* Document Review Cards */}
               <div className="space-y-3 mt-4">
                 {/* Document 1: trade_license_2026.pdf */}
-                <div className="border border-slate-200 rounded-xl p-4 hover:border-indigo-300 transition-all bg-gradient-to-r from-slate-50/50 to-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="border border-slate-200 rounded-xl p-4 hover:border-indigo-300 transition-all bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="flex items-start gap-3">
                     <div className="w-10 h-10 rounded-lg bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600 font-bold shrink-0">
                       PDF
@@ -428,8 +428,8 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                           Government Issued Trade License
                         </span>
                       </div>
-                      <div className="text-[11px] text-slate-400 font-mono mt-1">
-                        1.8 MB · Uploaded {selected.submittedDate} · Hash: <span className="text-slate-600">SHA-256: 7f83...bc91</span>
+                      <div className="text-[11px] text-slate-400 mt-1">
+                        1.8 MB · Uploaded {selected.submittedDate} · Hash: <span className="text-slate-600 font-mono">SHA-256: 7f83...bc91</span>
                       </div>
                     </div>
                   </div>
@@ -468,7 +468,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                 </div>
 
                 {/* Document 2: certificate_of_incorporation.pdf */}
-                <div className="border border-slate-200 rounded-xl p-4 hover:border-indigo-300 transition-all bg-gradient-to-r from-slate-50/50 to-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="border border-slate-200 rounded-xl p-4 hover:border-indigo-300 transition-all bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="flex items-start gap-3">
                     <div className="w-10 h-10 rounded-lg bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600 font-bold shrink-0">
                       PDF
@@ -480,8 +480,8 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                           RJSC Incorporation Certificate
                         </span>
                       </div>
-                      <div className="text-[11px] text-slate-400 font-mono mt-1">
-                        2.4 MB · Uploaded {selected.submittedDate} · Hash: <span className="text-slate-600">SHA-256: d41d...8cd9</span>
+                      <div className="text-[11px] text-slate-400 mt-1">
+                        2.4 MB · Uploaded {selected.submittedDate} · Hash: <span className="text-slate-600 font-mono">SHA-256: d41d...8cd9</span>
                       </div>
                     </div>
                   </div>
@@ -528,20 +528,20 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                     <span className="font-mono text-slate-300 font-semibold">
                       {activePdfDoc ? activePdfDoc.filename : 'trade_license_2026.pdf'}
                     </span>
-                    <span className="text-[10px] font-mono text-slate-400">· Page 1 of 1</span>
+                    <span className="text-[10px] text-slate-400">· Page 1 of 1</span>
                   </div>
 
                   <div className="flex items-center gap-3">
                     <button
                       onClick={() => setPdfZoom(Math.max(50, pdfZoom - 10))}
-                      className="px-2 py-0.5 rounded bg-slate-700 hover:bg-slate-600 font-mono text-slate-200"
+                      className="px-2 py-0.5 rounded bg-slate-700 hover:bg-slate-600 text-slate-200"
                     >
                       -
                     </button>
-                    <span className="font-mono text-[11px] text-slate-300">{pdfZoom}%</span>
+                    <span className="tabular-nums text-[11px] text-slate-300">{pdfZoom}%</span>
                     <button
                       onClick={() => setPdfZoom(Math.min(150, pdfZoom + 10))}
-                      className="px-2 py-0.5 rounded bg-slate-700 hover:bg-slate-600 font-mono text-slate-200"
+                      className="px-2 py-0.5 rounded bg-slate-700 hover:bg-slate-600 text-slate-200"
                     >
                       +
                     </button>
@@ -621,7 +621,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
               /* Verification Checklist & Decision Module (Pending State) */
               <div className="bg-white border border-amber-200 rounded-xl p-5 shadow-xs">
                 <div className="flex items-center gap-2 pb-3 border-b border-amber-100">
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
                   <h3 className="text-sm font-bold text-slate-900">Verification Checklist</h3>
                 </div>
 
@@ -706,7 +706,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                     <div className="text-slate-600">
                       Entity is authorized to post verified internship roles and review student applications.
                     </div>
-                    <div className="p-2.5 bg-emerald-50 rounded-lg border border-emerald-100 font-mono text-[11px] text-emerald-800">
+                    <div className="p-2.5 bg-emerald-50 rounded-lg border border-emerald-100 text-[11px] text-emerald-800">
                       Verified on Sep 7, 2026 by Superadmin Nafis U.
                     </div>
                   </div>
@@ -722,7 +722,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                 </div>
 
                 {/* DANGER ZONE Module */}
-                <div className="bg-white border border-rose-200 rounded-xl p-5 shadow-xs bg-gradient-to-b from-white to-rose-50/30">
+                <div className="bg-white border border-rose-200 rounded-xl p-5 shadow-xs">
                   <div className="flex items-center gap-2 pb-3 border-b border-rose-100 text-rose-700">
                     <svg className="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
@@ -751,7 +751,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
         {/* Modal: Request Clarification */}
         {showClarificationModal && (
-          <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+          <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-slate-200">
               <h2 className="text-base font-bold text-slate-900 mb-1">Request Clarification / Re-upload</h2>
               <p className="text-xs text-slate-500 mb-4">
@@ -784,7 +784,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
         {/* Modal: Mandatory Rejection Reason */}
         {showRejectModal && (
-          <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+          <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-rose-200">
               <h2 className="text-base font-bold text-rose-900 mb-1">Reject Registration Dossier</h2>
               <p className="text-xs text-slate-500 mb-4">
@@ -818,7 +818,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
         {/* Modal: Revoke Status */}
         {showRevokeModal && (
-          <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+          <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-amber-200">
               <h2 className="text-base font-bold text-slate-900 mb-1">Revoke Verification Status</h2>
               <p className="text-xs text-slate-600 mb-4">
@@ -844,7 +844,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
         {/* Modal: Danger Zone Hard Delete */}
         {showDeleteModal && (
-          <div className="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+          <div className="fixed inset-0 bg-slate-900/70 z-50 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-rose-300">
               <div className="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mb-3">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
@@ -902,7 +902,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
         <div>
           <div className="flex items-center gap-3">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">Compliance & Verification Queue</h1>
-            <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 tabular-nums">
               {pendingCount} Pending Review
             </span>
           </div>
@@ -1003,7 +1003,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                         </span>
                       ) : c.verificationStatus === 'pending' ? (
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
-                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
                           Needs Audit
                         </span>
                       ) : (
@@ -1013,11 +1013,11 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
                       )}
                     </td>
                     <td className="px-4 py-3.5">
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[10px] font-medium border border-slate-200">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[10px] font-medium border border-slate-200">
                         📄 2 Files Attached
                       </span>
                     </td>
-                    <td className="px-4 py-3.5 font-mono text-slate-600 text-[11px]">
+                    <td className="px-4 py-3.5 text-slate-600 text-[11px]">
                       {c.submittedDate}
                     </td>
                     <td className="px-5 py-3.5 text-right">
@@ -1042,7 +1042,7 @@ export default function AdminVerificationsPage({ navigate, companyId }: Props) {
 
       {/* Add Company Manual Ingestion Modal */}
       {showAddModal && (
-        <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-slate-200">
             <h2 className="text-base font-bold text-slate-900 mb-1">Ingest Verification Ticket</h2>
             <p className="text-xs text-slate-500 mb-4">Direct administrative addition to the compliance review queue.</p>

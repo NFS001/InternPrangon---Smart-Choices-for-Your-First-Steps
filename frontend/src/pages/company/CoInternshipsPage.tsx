@@ -225,7 +225,7 @@ export default function CoInternshipsPage({ navigate }: Props) {
 
       {/* CREATE MODAL / DRAWER */}
       {createMode && (
-        <div className="bg-white rounded-3xl border border-indigo-200 p-6 lg:p-8 shadow-xl space-y-5 animate-scale-up">
+        <div className="bg-white rounded-2xl border border-indigo-200 p-6 lg:p-8 shadow-xl space-y-5 animate-scale-up">
           <div className="flex items-center justify-between pb-3 border-b border-slate-100">
             <div>
               <h2 className="text-lg font-bold text-slate-900">Create New Internship Vacancy</h2>

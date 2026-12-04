@@ -232,15 +232,11 @@ export default function CompanyDetailPage({
   const reviewsToDisplay = liveReviews.length > 0 ? liveReviews : getMockReviewsForCompany(company.name);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 right-1/4 w-[600px] h-[380px] bg-indigo-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-96 left-1/4 w-[500px] h-[340px] bg-orange-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white relative">
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="fixed top-6 right-6 z-50 bg-[#0F172A]/90 backdrop-blur-md text-white px-5 py-3 rounded-2xl shadow-2xl text-xs font-semibold flex items-center gap-2.5 border border-white/10 animate-fade-in">
-          <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0 animate-ping" />
+        <div className="fixed top-6 right-6 z-50 bg-[#0F172A] text-white px-5 py-3 rounded-2xl shadow-2xl text-xs font-semibold flex items-center gap-2.5 border border-slate-700 animate-fade-in">
+          <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0" />
           <span>{toastMessage}</span>
         </div>
       )}
@@ -312,7 +308,7 @@ export default function CompanyDetailPage({
           2. COMPANY HERO & COVER SHOWCASE
           ═══════════════════════════════════════════════════════════════ */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-2">
-        <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
           {/* 16:6 Aspect Ratio Photographic Cover Banner */}
           <div className="relative w-full h-48 sm:h-64 lg:h-72 overflow-hidden bg-slate-900">
             <img
@@ -321,7 +317,7 @@ export default function CompanyDetailPage({
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-            <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white text-xs font-semibold border border-white/20">
+            <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0F172A] text-white text-xs font-semibold border border-slate-700">
               📍 {company.location || "Mohakhali, Dhaka"}
             </span>
           </div>
@@ -370,7 +366,7 @@ export default function CompanyDetailPage({
                 ═══════════════════════════════════════════════════════════ */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-6 border-t border-slate-100">
               {/* Metric 1 */}
-              <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-200/60 flex flex-col justify-between">
+              <div className="p-4 rounded-xl bg-amber-50 flex flex-col justify-between">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-amber-700">Student Rating</span>
                 <div className="flex items-center gap-1.5 mt-2">
                   <span className="text-2xl font-black text-[#0F172A]">★ {company.rating ? company.rating.toFixed(1) : "5.0"}</span>
@@ -379,7 +375,7 @@ export default function CompanyDetailPage({
               </div>
 
               {/* Metric 2 */}
-              <div className="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200/60 flex flex-col justify-between">
+              <div className="p-4 rounded-xl bg-emerald-50 flex flex-col justify-between">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Average Intern Stipend</span>
                 <p className="text-xl sm:text-2xl font-black text-emerald-700 mt-2">
                   {company.avgStipend || "BDT 18,000 / mo"}
@@ -387,7 +383,7 @@ export default function CompanyDetailPage({
               </div>
 
               {/* Metric 3 */}
-              <div className="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200/60 flex flex-col justify-between">
+              <div className="p-4 rounded-xl bg-indigo-50 flex flex-col justify-between">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Active Opportunities</span>
                 <p className="text-2xl font-black text-indigo-700 mt-2">
                   {activeInternshipsToDisplay.length > 0 ? activeInternshipsToDisplay.length : 2} Open Roles
@@ -395,8 +391,8 @@ export default function CompanyDetailPage({
               </div>
 
               {/* Metric 4 */}
-              <div className="p-4 rounded-2xl bg-violet-50/60 border border-violet-200/60 flex flex-col justify-between">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-violet-700">Recruiter Response</span>
+              <div className="p-4 rounded-xl bg-slate-50 flex flex-col justify-between">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-600">Recruiter Response</span>
                 <p className="text-2xl font-black text-[#0F172A] mt-2">&lt; 48 Hours</p>
               </div>
             </div>
@@ -406,7 +402,7 @@ export default function CompanyDetailPage({
         {/* ═══════════════════════════════════════════════════════════════
             4. SEGMENTED TAB NAVIGATION
             ═══════════════════════════════════════════════════════════════ */}
-        <div className="flex items-center gap-2 mt-8 mb-6 bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/80 p-1.5 max-w-md shadow-xs">
+        <div className="flex items-center gap-2 mt-8 mb-6 bg-white rounded-2xl border border-slate-200 p-1.5 max-w-md shadow-xs">
           <button
             onClick={() => setTab("about")}
             className={`flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
@@ -452,9 +448,8 @@ export default function CompanyDetailPage({
               <>
                 {/* "About Company" Section */}
                 {tab === "about" && (
-                  <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
-                    <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Company Overview</span>
-                    <h2 className="text-2xl font-bold text-[#0F172A] mt-1 mb-4">About {company.name}</h2>
+                  <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+                    <h2 className="text-2xl font-bold text-[#0F172A] mb-4">About {company.name}</h2>
                     <div className="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
                       <p>
                         {company.about || company.description || `${company.name} is one of Bangladesh's recognized organizations delivering industry-leading solutions in ${company.industry || "Software & Cloud Solutions"}. They foster an inclusive, high-growth environment that prioritizes hands-on professional development.`}
@@ -468,10 +463,9 @@ export default function CompanyDetailPage({
 
                 {/* "Workplace & Engineering Culture" Bento Gallery */}
                 {tab === "about" && (
-                  <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
                     <div className="mb-6">
-                      <span className="text-xs font-bold text-[#F97316] uppercase tracking-widest">Behind the Scenes</span>
-                      <h2 className="text-2xl font-bold text-[#0F172A] mt-1">Workplace & Engineering Culture</h2>
+                      <h2 className="text-2xl font-bold text-[#0F172A]">Workplace & Engineering Culture</h2>
                       <p className="text-xs sm:text-sm text-slate-500 mt-1">
                         Take a look inside the daily creative and collaborative atmosphere at {company.name}.
                       </p>
@@ -526,11 +520,10 @@ export default function CompanyDetailPage({
 
                 {/* "Active Internship Opportunities" at this Company */}
                 {(tab === "about" || tab === "internships") && (
-                  <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
                     <div className="flex items-center justify-between mb-6">
                       <div>
-                        <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Open Positions</span>
-                        <h2 className="text-2xl font-bold text-[#0F172A] mt-1">
+                        <h2 className="text-2xl font-bold text-[#0F172A]">
                           Active Internship Opportunities at {company.name}
                         </h2>
                       </div>
@@ -570,7 +563,7 @@ export default function CompanyDetailPage({
                                   },
                                 })
                               }
-                              className="p-5 rounded-2xl border border-slate-200/90 bg-white hover:border-indigo-300 hover:shadow-md transition-all cursor-pointer flex flex-col justify-between"
+                              className="p-5 rounded-xl bg-slate-50 hover:bg-indigo-50/50 transition-all cursor-pointer flex flex-col justify-between"
                             >
                               <div>
                                 <div className="flex items-center justify-between mb-2">
@@ -601,11 +594,10 @@ export default function CompanyDetailPage({
 
                 {/* "Student Reviews" Section */}
                 {(tab === "about" || tab === "reviews") && (
-                  <div className="bg-white/95 backdrop-blur-md rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
                     <div className="flex items-center justify-between mb-6">
                       <div>
-                        <span className="text-xs font-bold text-amber-600 uppercase tracking-widest">Verified Experiences</span>
-                        <h2 className="text-2xl font-bold text-[#0F172A] mt-1">Student Reviews</h2>
+                        <h2 className="text-2xl font-bold text-[#0F172A]">Student Reviews</h2>
                       </div>
                       <button
                         onClick={() => navigate("write-review", { companyId: company.mongoId || company.id, companyName: company.name })}
@@ -619,7 +611,7 @@ export default function CompanyDetailPage({
                       {reviewsToDisplay.map((rev) => (
                         <div
                           key={rev.id}
-                          className="p-5 rounded-2xl border border-slate-200/80 bg-white/90 shadow-2xs flex flex-col gap-3"
+                          className="p-5 rounded-xl bg-slate-50 flex flex-col gap-3"
                         >
                           <div className="flex items-start justify-between">
                             <div>
@@ -661,7 +653,7 @@ export default function CompanyDetailPage({
               ───────────────────────────────────────────────────────────── */}
           <div className="sticky top-20 flex flex-col gap-6">
             {/* 1. "Company Snapshot" Card */}
-            <div className="bg-white/95 backdrop-blur-xl rounded-3xl border border-slate-200/90 p-6 sm:p-7 shadow-[0_12px_40px_rgba(15,23,42,0.06)]">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-[0_12px_40px_rgba(15,23,42,0.06)]">
               <h3 className="text-base font-bold text-[#0F172A] mb-4 pb-3 border-b border-slate-100">
                 Company Snapshot
               </h3>
@@ -715,7 +707,7 @@ export default function CompanyDetailPage({
             </div>
 
             {/* 2. "Internship Program Benefits" */}
-            <div className="bg-white/95 backdrop-blur-xl rounded-3xl border border-slate-200/90 p-6 sm:p-7 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xs">
               <h3 className="text-base font-bold text-[#0F172A] mb-4 pb-3 border-b border-slate-100">
                 Internship Program Benefits
               </h3>
@@ -743,7 +735,7 @@ export default function CompanyDetailPage({
             </div>
 
             {/* 3. Interactive Location Map Snippet */}
-            <div className="bg-white/95 backdrop-blur-xl rounded-3xl border border-slate-200/90 p-6 shadow-xs">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Campus Location</span>
                 <a
@@ -767,11 +759,11 @@ export default function CompanyDetailPage({
                   <path d="M 0 0 L 70 0 L 50 35 L 0 25 Z" fill="#E0F2FE" />
                   <rect x="180" y="8" width="80" height="30" rx="6" fill="#DCFCE7" />
                   {/* Pin */}
-                  <circle cx="150" cy="60" r="14" fill="rgba(99, 102, 241, 0.2)" className="animate-ping" />
+                  <circle cx="150" cy="60" r="14" fill="rgba(99, 102, 241, 0.2)" />
                   <circle cx="150" cy="60" r="8" fill="#4F46E5" />
                   <circle cx="150" cy="60" r="3" fill="#FFFFFF" />
                 </svg>
-                <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-xs text-[10px] font-bold text-slate-800 shadow-xs border border-slate-200">
+                <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-lg bg-white text-[10px] font-bold text-slate-800 shadow-xs border border-slate-200">
                   📍 {company.location || "Dhaka, Bangladesh"}
                 </div>
               </div>

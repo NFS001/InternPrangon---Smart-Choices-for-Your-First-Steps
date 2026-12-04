@@ -55,7 +55,7 @@ export default function CoDashboardPage({ navigate }: Props) {
             <span className="font-semibold text-slate-700">Sunday, Nov 1, 2026</span>
             <span>·</span>
             <span className="inline-flex items-center gap-1 text-emerald-600 font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
               Recruiting Portal active
             </span>
           </p>
@@ -339,7 +339,7 @@ export default function CoDashboardPage({ navigate }: Props) {
                           }}
                         />
                       ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-indigo-500 to-purple-600 text-white font-bold text-xs flex items-center justify-center">
+                        <div className="w-full h-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center">
                           {initials}
                         </div>
                       )}
@@ -383,7 +383,7 @@ export default function CoDashboardPage({ navigate }: Props) {
         {/* Card 1: Post New Internship (Indigo Gradient) */}
         <div
           onClick={() => navigate("co-internships")}
-          className="rounded-2xl p-6 bg-gradient-to-br from-indigo-900 via-indigo-950 to-slate-900 text-white shadow-md hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
+          className="rounded-2xl p-6 bg-slate-900 text-white shadow-md hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
         >
           <div>
             <div className="w-10 h-10 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center text-lg mb-3">

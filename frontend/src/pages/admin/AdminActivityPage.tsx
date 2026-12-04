@@ -303,7 +303,7 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
         <div>
           <div className="flex items-center gap-3">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">System Activity & Audit Trail</h1>
-            <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
               SOC-2 Type II Immutable
             </span>
           </div>
@@ -312,9 +312,9 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
           </p>
         </div>
 
-        <div className="flex items-center gap-3 text-xs font-mono self-start md:self-auto">
+        <div className="flex items-center gap-3 text-xs self-start md:self-auto">
           <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-emerald-500" />
             Append-Only Stream Active
           </span>
         </div>
@@ -416,7 +416,7 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
                     </td>
 
                     {/* Timestamp */}
-                    <td className="px-4 py-3.5 font-mono text-[11px] text-slate-500 whitespace-nowrap">
+                    <td className="px-4 py-3.5 text-[11px] text-slate-500 whitespace-nowrap tabular-nums">
                       {log.timestamp}
                     </td>
 
@@ -468,10 +468,10 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
 
         {/* Footer */}
         <div className="px-5 py-3.5 border-t border-slate-200/80 bg-slate-50/60 flex items-center justify-between text-xs text-slate-500">
-          <div className="font-mono">
+          <div>
             Showing <strong className="text-slate-800">{filtered.length}</strong> authenticated audit events
           </div>
-          <div className="font-mono text-[11px] text-emerald-700 font-semibold">
+          <div className="text-[11px] text-emerald-700 font-semibold">
             HMAC-SHA256 Signatures Valid
           </div>
         </div>
@@ -479,7 +479,7 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
 
       {/* View Event JSON / State Diff Modal */}
       {selectedLog && (
-        <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl p-6 max-w-xl w-full shadow-2xl border border-slate-200">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
@@ -498,7 +498,7 @@ export default function AdminActivityPage({ navigate: _navigate }: { navigate: N
 
             <div className="my-4 space-y-3 text-xs">
               {/* Event Metadata Banner */}
-              <div className="p-3 bg-slate-50 rounded-lg border border-slate-100 grid grid-cols-2 gap-3 font-mono text-[11px]">
+              <div className="p-3 bg-slate-50 rounded-lg border border-slate-100 grid grid-cols-2 gap-3 text-[11px]">
                 <div>
                   <span className="text-slate-400 block text-[9px] uppercase font-bold">Action Taken</span>
                   <span className="font-bold text-slate-900">{selectedLog.actionCode}</span>

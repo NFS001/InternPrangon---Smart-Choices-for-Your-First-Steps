@@ -75,10 +75,10 @@ export default function LoginPage({ navigate, onLogin, onSubmit, error, loading 
               <span className="font-sans font-extrabold text-2xl text-slate-900 tracking-tight">
                 Intern
               </span>
-              <span className="font-sans text-2xl font-black tracking-tight bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 bg-clip-text text-transparent ml-[2px]">
+              <span className="font-sans text-2xl font-black tracking-tight text-[#EA580C] ml-[2px]">
                 Prangon
               </span>
-              <span className="w-2 h-2 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 ml-0.5 mb-1.5 shrink-0 shadow-sm" />
+              <span className="w-2 h-2 rounded-full bg-[#F97316] ml-0.5 mb-1.5 shrink-0" />
             </div>
           </div>
 

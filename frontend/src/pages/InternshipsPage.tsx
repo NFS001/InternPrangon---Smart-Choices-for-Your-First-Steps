@@ -185,11 +185,7 @@ export default function InternshipsPage({
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white">
-      {/* ── Background Aura Glows ── */}
-      <div className="absolute top-0 right-1/4 w-[500px] h-[350px] bg-indigo-500/8 rounded-full blur-[120px] pointer-events-none -z-10" />
-      <div className="absolute top-48 left-1/4 w-[450px] h-[300px] bg-orange-500/8 rounded-full blur-[130px] pointer-events-none -z-10" />
-
+    <div className="min-h-screen bg-[#fafaf9] text-[#0F172A] pb-24 font-sans selection:bg-indigo-500 selection:text-white">
       {/* ═══════════════════════════════════════════════════════════════
           PAGE HEADER & UNIFIED DUAL SEARCH BAR
           ═══════════════════════════════════════════════════════════════ */}
@@ -224,7 +220,7 @@ export default function InternshipsPage({
         </div>
 
         {/* ── Unified Dual Search Bar ── */}
-        <div className="w-full bg-white/90 backdrop-blur-xl rounded-2xl border border-slate-200/80 p-2 sm:p-2.5 shadow-[0_12px_36px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-6">
+        <div className="w-full bg-white rounded-2xl border border-slate-200 p-2 sm:p-2.5 shadow-[0_12px_36px_rgba(15,23,42,0.05)] flex flex-col sm:flex-row items-stretch sm:items-center gap-2 mb-6">
           {/* Search role, company, or skills */}
           <div className="flex items-center gap-3 px-4 py-2.5 flex-1 min-w-0">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366F1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">
@@ -282,7 +278,7 @@ export default function InternshipsPage({
         </div>
 
         {/* ── Filters & Sorting Controls Bar ── */}
-        <div className="bg-white/80 backdrop-blur-md rounded-2xl border border-slate-200/80 p-4 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+        <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-3">
             {/* Compensation Toggle */}
             <div className="flex items-center rounded-xl bg-slate-100 p-1 text-xs font-bold text-slate-600">
@@ -376,7 +372,7 @@ export default function InternshipsPage({
           ═══════════════════════════════════════════════════════════════ */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-4">
         {results.length === 0 ? (
-          <div className="py-24 text-center bg-white/70 backdrop-blur-md rounded-3xl border border-slate-200/80 max-w-lg mx-auto p-8 shadow-xs">
+          <div className="py-24 text-center bg-white rounded-2xl border border-slate-200 max-w-lg mx-auto p-8 shadow-xs">
             <div className="w-16 h-16 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-3xl mx-auto mb-4">
               🔍
             </div>
@@ -414,7 +410,7 @@ export default function InternshipsPage({
                       internshipData: intern,
                     })
                   }
-                  className="group relative bg-white/90 backdrop-blur-sm rounded-2xl border border-slate-200/80 p-5 sm:p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(99,102,241,0.09)] hover:border-indigo-300 focus-within:ring-2 focus-within:ring-indigo-500 cursor-pointer"
+                  className="group relative bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(99,102,241,0.09)] hover:border-indigo-300 focus-within:ring-2 focus-within:ring-indigo-500 cursor-pointer"
                 >
                   <div>
                     {/* Header: Verified Company Logo, Gold Featured Badge, Bookmark */}

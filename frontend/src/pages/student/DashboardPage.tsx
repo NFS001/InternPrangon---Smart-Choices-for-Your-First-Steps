@@ -121,11 +121,8 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
         </div>
       </div>
 
-      {/* 2. Profile Strength Celebration Banner (Glassmorphic) */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-indigo-900 via-indigo-850 to-slate-900 p-6 md:p-8 text-white shadow-lg border border-indigo-500/20">
-        {/* Ambient background glows */}
-        <div className="absolute -top-16 -right-16 w-64 h-64 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-16 left-1/3 w-64 h-64 bg-orange-500/15 rounded-full blur-3xl pointer-events-none" />
+      {/* 2. Profile Strength Banner */}
+      <div className="relative overflow-hidden rounded-2xl bg-slate-900 p-6 md:p-8 text-white shadow-lg border border-slate-800">
 
         <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6">
           {/* Left: Circular SVG Progress Gauge */}
@@ -179,13 +176,13 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
           <div className="flex flex-wrap items-center gap-3 w-full lg:w-auto justify-start lg:justify-end">
             <button
               onClick={() => navigate("profile")}
-              className="px-4 py-2 bg-white/10 hover:bg-white/20 text-white font-medium text-xs md:text-sm rounded-xl border border-white/15 backdrop-blur-sm transition-all"
+              className="px-4 py-2 bg-white/10 hover:bg-white/20 text-white font-medium text-xs md:text-sm rounded-xl border border-white/15 transition-all"
             >
               Update Skills
             </button>
             <button
               onClick={() => setIsPreviewOpen(true)}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600/60 hover:bg-indigo-600 text-white font-medium text-xs md:text-sm rounded-xl border border-indigo-400/40 backdrop-blur-sm transition-all shadow-sm"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-xs md:text-sm rounded-xl border border-indigo-500 transition-all shadow-sm"
               title="Click to preview verified resume"
             >
               <span>📄</span>
@@ -198,7 +195,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
       {/* 3. Bento Grid (3-Column Layout) */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {/* Column 1: "Recommended For You" */}
-        <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
               <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-2">
@@ -210,7 +207,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
 
             <div className="space-y-3.5">
               {/* Card 1: Brain Station 23 */}
-              <div className="p-3.5 rounded-xl border border-slate-100 bg-slate-50/50 hover:bg-indigo-50/30 hover:border-indigo-100 transition-all group">
+              <div className="p-3.5 rounded-xl bg-slate-50 hover:bg-indigo-50/60 transition-all group">
                 <div className="flex items-start gap-3">
                   <CompanyLogo name="Brain Station 23" size={42} />
                   <div className="flex-1 min-w-0">
@@ -240,7 +237,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
               </div>
 
               {/* Card 2: Chaldal */}
-              <div className="p-3.5 rounded-xl border border-slate-100 bg-slate-50/50 hover:bg-emerald-50/30 hover:border-emerald-100 transition-all group">
+              <div className="p-3.5 rounded-xl bg-slate-50 hover:bg-emerald-50/60 transition-all group">
                 <div className="flex items-start gap-3">
                   <CompanyLogo name="Chaldal" size={42} />
                   <div className="flex-1 min-w-0">
@@ -270,11 +267,11 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
               </div>
 
               {/* Card 3: ShopUp */}
-              <div className="p-3.5 rounded-xl border border-slate-100 bg-slate-50/50 hover:bg-purple-50/30 hover:border-purple-100 transition-all group">
+              <div className="p-3.5 rounded-xl bg-slate-50 hover:bg-orange-50/60 transition-all group">
                 <div className="flex items-start gap-3">
                   <CompanyLogo name="ShopUp" size={42} />
                   <div className="flex-1 min-w-0">
-                    <h3 className="font-semibold text-slate-900 text-sm truncate group-hover:text-purple-600 transition-colors">
+                    <h3 className="font-semibold text-slate-900 text-sm truncate group-hover:text-orange-600 transition-colors">
                       Operations & Supply Chain Intern
                     </h3>
                     <p className="text-xs text-slate-500 font-medium">ShopUp · Mohakhali, Dhaka</p>
@@ -310,7 +307,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
         </div>
 
         {/* Column 2: "Live Application Pipeline" */}
-        <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
               <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-2">
@@ -324,7 +321,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
 
             <div className="space-y-3.5">
               {applications.length === 0 ? (
-                <div className="py-8 text-center bg-slate-50/50 rounded-xl border border-dashed border-slate-200 p-4">
+                <div className="py-8 text-center bg-slate-50 rounded-xl p-4">
                   <p className="text-xs font-semibold text-slate-700">No active applications yet</p>
                   <p className="text-[11px] text-slate-400 mt-1">Start your journey by applying to top verified openings.</p>
                   <button
@@ -344,13 +341,11 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
 
                   let badgeColor = "bg-slate-100 text-slate-700 border-slate-200";
                   let dotColor = "bg-slate-400";
-                  let pulse = false;
                   let stageSubtitle = `Applied ${new Date(app.appliedDate || Date.now()).toLocaleDateString("en-US", { month: "short", day: "numeric" })}`;
 
                   if (status === "Interviewing") {
                     badgeColor = "bg-amber-100 text-amber-800 border-amber-300";
                     dotColor = "bg-amber-500";
-                    pulse = true;
                     stageSubtitle = "📅 Tech Interview Scheduled";
                   } else if (status === "Shortlisted") {
                     badgeColor = "bg-indigo-100 text-indigo-800 border-indigo-300";
@@ -365,12 +360,12 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
                   return (
                     <div
                       key={app.applicationId || idx}
-                      className={`p-3.5 rounded-xl border transition-all ${
+                      className={`p-3.5 rounded-xl transition-all ${
                         status === "Interviewing"
-                          ? "border-amber-200/70 bg-amber-50/20 hover:bg-amber-50/40"
+                          ? "bg-amber-50/50 hover:bg-amber-50"
                           : status === "Shortlisted"
-                          ? "border-indigo-200/70 bg-indigo-50/20 hover:bg-indigo-50/40"
-                          : "border-slate-200 bg-slate-50/40 hover:bg-slate-100/50"
+                          ? "bg-indigo-50/50 hover:bg-indigo-50"
+                          : "bg-slate-50 hover:bg-slate-100/70"
                       }`}
                     >
                       <div className="flex items-start justify-between gap-2">
@@ -384,7 +379,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
                           </div>
                         </div>
                         <span className={`shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold border ${badgeColor}`}>
-                          <span className={`w-1.5 h-1.5 rounded-full ${dotColor} ${pulse ? "animate-pulse" : ""}`} />
+                          <span className={`w-1.5 h-1.5 rounded-full ${dotColor}`} />
                           {status}
                         </span>
                       </div>
@@ -415,18 +410,18 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
         {/* Column 3: "Metrics & Activity" */}
         <div className="space-y-6">
           {/* 2x2 Stat Matrix */}
-          <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-5 shadow-sm">
+          <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
             <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">
               Performance & Metrics
             </h2>
             <div className="grid grid-cols-2 gap-3">
-              <div className="bg-indigo-50/70 border border-indigo-100/80 rounded-xl p-3.5">
+              <div className="bg-indigo-50 rounded-xl p-3.5">
                 <p className="text-2xl font-black text-indigo-700 tracking-tight">{points}</p>
                 <p className="text-xs font-semibold text-indigo-900 mt-0.5">Contributor Pts</p>
                 <p className="text-[10px] text-indigo-500">🌱 {badge} Tier</p>
               </div>
 
-              <div className="bg-amber-50/70 border border-amber-100/80 rounded-xl p-3.5">
+              <div className="bg-amber-50 rounded-xl p-3.5">
                 <p className="text-2xl font-black text-amber-700 tracking-tight">{activeApps.length}</p>
                 <p className="text-xs font-semibold text-amber-900 mt-0.5">Active Roles</p>
                 <p className="text-[10px] text-amber-600">
@@ -434,13 +429,13 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
                 </p>
               </div>
 
-              <div className="bg-slate-50 border border-slate-200/70 rounded-xl p-3.5">
+              <div className="bg-slate-50 rounded-xl p-3.5">
                 <p className="text-2xl font-black text-slate-800 tracking-tight">{savedCount}</p>
                 <p className="text-xs font-semibold text-slate-700 mt-0.5">Saved Roles</p>
                 <p className="text-[10px] text-slate-400">Shortlisted</p>
               </div>
 
-              <div className="bg-emerald-50/70 border border-emerald-100/80 rounded-xl p-3.5">
+              <div className="bg-emerald-50 rounded-xl p-3.5">
                 <p className="text-2xl font-black text-emerald-700 tracking-tight">100%</p>
                 <p className="text-xs font-semibold text-emerald-900 mt-0.5">Profile Score</p>
                 <p className="text-[10px] text-emerald-600">Verified student</p>
@@ -449,7 +444,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
           </div>
 
           {/* Recent Notification Stream */}
-          <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 rounded-2xl p-5 shadow-sm">
+          <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
             <div className="flex items-center justify-between mb-3">
               <h2 className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                 Recent Alerts
@@ -478,7 +473,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
               ) : interviewingApps.length > 0 ? (
                 <>
                   <div className="flex items-start gap-2.5 text-xs">
-                    <span className="w-2 h-2 rounded-full bg-red-500 mt-1.5 shrink-0 animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-red-500 mt-1.5 shrink-0" />
                     <div className="flex-1 min-w-0">
                       <p className="text-slate-800 font-semibold leading-tight">
                         {typeof interviewingApps[0].internship === "object" ? interviewingApps[0].internship?.company : "Company"} scheduled Technical Interview
@@ -513,7 +508,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
       </div>
 
       {/* 4. Bottom Gamification Strip */}
-      <div className="rounded-2xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 border border-slate-800 p-6 text-white shadow-md">
+      <div className="rounded-2xl bg-slate-900 border border-slate-800 p-6 text-white shadow-md">
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-3">
@@ -531,7 +526,7 @@ export default function DashboardPage({ navigate, currentUser }: Props) {
             {/* Progress bar */}
             <div className="mt-4 w-full bg-slate-800/80 rounded-full h-2.5 overflow-hidden border border-slate-700/50">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-orange-500 transition-all duration-700"
+                className="h-full rounded-full bg-indigo-500 transition-all duration-700"
                 style={{ width: "25%" }}
               />
             </div>
